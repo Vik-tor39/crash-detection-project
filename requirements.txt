@@ -1,0 +1,16 @@
+# Core
+opencv-python==4.10.0.84
+numpy==1.26.4
+
+# Detection
+ultralytics==8.3.40          # YOLOv8n
+
+# Tracking — SORT
+filterpy==1.4.5               # Kalman filter
+scipy==1.13.1                 # Hungarian algorithm
+
+# Visualization / metrics
+matplotlib==3.9.2
+
+# Utilities
+tqdm==4.66.5
